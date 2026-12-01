@@ -1,10 +1,10 @@
 cask "agent-session-manager" do
-  version "1.0.0"
-  sha256 "09ffd65fb99442565d1b7911bf0b10b5df8e3f8451b1979d2a3b3a6aab9ec1ec"
+  version "1.1.0"
+  sha256 "a81ac0c05fe96bb2479d461a3b5981492f2d73a3f72add7b2d5141f3da63f5b9"
 
   url "https://github.com/reorx/agent-session-manager/releases/download/v#{version}/AgentSessionManager-#{version}.dmg"
   name "Agent Session Manager"
-  desc "Browse, search and resume Claude Code sessions"
+  desc "Browse, search and resume Claude Code, Codex and Antigravity CLI sessions"
   homepage "https://github.com/reorx/agent-session-manager"
 
   livecheck do
