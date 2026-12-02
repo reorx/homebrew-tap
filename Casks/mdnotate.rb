@@ -1,6 +1,6 @@
 cask "mdnotate" do
-  version "0.17.0"
-  sha256 "d18c7ce7957cbf497efadcadf94c5d59533dea5bdbc3897593ee631c449b2a98"
+  version "0.18.0"
+  sha256 "b09ea8d37d4d62578ea9c31348a92f0171de777a8f0cc528f76d965351f36366"
 
   url "https://github.com/reorx/mdnotate/releases/download/v#{version}/mdnotate_#{version}_universal.dmg"
   name "mdnotate"
