@@ -1,6 +1,6 @@
 cask "agent-session-manager" do
-  version "1.2.0"
-  sha256 "05b3558e654c5981c46a73d30585ee0beb29480f1fe02e26df53d7565cea0bcb"
+  version "1.3.0"
+  sha256 "9bfd8b169ea77d0d8cd20a9691dadbfed3a819ec2347281c4d635f12de660ad9"
 
   url "https://github.com/reorx/agent-session-manager/releases/download/v#{version}/AgentSessionManager-#{version}.dmg"
   name "Agent Session Manager"
